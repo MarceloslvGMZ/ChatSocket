@@ -1,0 +1,7 @@
+br\com\chatapp\servidor\ClientHandler.class
+br\com\chatapp\cliente\ChatClientFX.class
+br\com\chatapp\cliente\ChatController.class
+br\com\chatapp\cliente\Cliente.class
+br\com\chatapp\servidor\UserManager.class
+br\com\chatapp\servidor\ChatServer.class
+br\com\chatapp\cliente\LoginController.class
